@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bienvenue</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: white;
+            color: #185a9d;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Bienvenue {{ username }} 👋</h1>
+    <p>Connexion réussie avec succès.</p>
+    <a href="/">Retour à la connexion</a>
+</div>
+
+</body>
+</html>
